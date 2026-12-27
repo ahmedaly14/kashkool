@@ -1,0 +1,18 @@
+services:
+  - type: web
+    name: kashkool
+    runtime: docker
+    plan: free
+    region: frankfurt
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /health
+    autoDeploy: true
+    envVars:
+      - key: Jwt__Key
+        generateValue: true
+      - key: Jwt__Issuer
+        value: kashkool
+      - key: Jwt__Audience
+        value: kashkool-client
+      - key: Jwt__AccessTokenMinutes
+        value: "60"

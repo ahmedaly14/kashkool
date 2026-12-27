@@ -1,0 +1,57 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{E1B43AA7-F8D0-4C5A-9CDB-3DEC20C7824B}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Kashkool.Domain", "src\Kashkool.Domain\Kashkool.Domain.csproj", "{98BF0EC6-BEF3-425A-96AC-037A9F0250D2}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Kashkool.Application", "src\Kashkool.Application\Kashkool.Application.csproj", "{7A53F4A1-FE89-4E13-B9A0-2EB9998441D4}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Kashkool.Api", "src\Kashkool.Api\Kashkool.Api.csproj", "{6D4AA1E1-5D11-4B54-832A-B535C00A9712}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "tests", "tests", "{42F7276B-7AFF-4B2C-BD2E-208A399A1E8D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Kashkool.Domain.Tests", "tests\Kashkool.Domain.Tests\Kashkool.Domain.Tests.csproj", "{1AD08398-1DA5-44B9-99B4-9C7C2D976B59}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Kashkool.Application.Tests", "tests\Kashkool.Application.Tests\Kashkool.Application.Tests.csproj", "{44CC54DF-9BD1-4E2F-839A-F9993A745C92}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{98BF0EC6-BEF3-425A-96AC-037A9F0250D2}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{98BF0EC6-BEF3-425A-96AC-037A9F0250D2}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{98BF0EC6-BEF3-425A-96AC-037A9F0250D2}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{98BF0EC6-BEF3-425A-96AC-037A9F0250D2}.Release|Any CPU.Build.0 = Release|Any CPU
+		{7A53F4A1-FE89-4E13-B9A0-2EB9998441D4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7A53F4A1-FE89-4E13-B9A0-2EB9998441D4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7A53F4A1-FE89-4E13-B9A0-2EB9998441D4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7A53F4A1-FE89-4E13-B9A0-2EB9998441D4}.Release|Any CPU.Build.0 = Release|Any CPU
+		{6D4AA1E1-5D11-4B54-832A-B535C00A9712}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6D4AA1E1-5D11-4B54-832A-B535C00A9712}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6D4AA1E1-5D11-4B54-832A-B535C00A9712}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6D4AA1E1-5D11-4B54-832A-B535C00A9712}.Release|Any CPU.Build.0 = Release|Any CPU
+		{1AD08398-1DA5-44B9-99B4-9C7C2D976B59}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1AD08398-1DA5-44B9-99B4-9C7C2D976B59}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1AD08398-1DA5-44B9-99B4-9C7C2D976B59}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1AD08398-1DA5-44B9-99B4-9C7C2D976B59}.Release|Any CPU.Build.0 = Release|Any CPU
+		{44CC54DF-9BD1-4E2F-839A-F9993A745C92}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{44CC54DF-9BD1-4E2F-839A-F9993A745C92}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{44CC54DF-9BD1-4E2F-839A-F9993A745C92}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{44CC54DF-9BD1-4E2F-839A-F9993A745C92}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{98BF0EC6-BEF3-425A-96AC-037A9F0250D2} = {E1B43AA7-F8D0-4C5A-9CDB-3DEC20C7824B}
+		{7A53F4A1-FE89-4E13-B9A0-2EB9998441D4} = {E1B43AA7-F8D0-4C5A-9CDB-3DEC20C7824B}
+		{6D4AA1E1-5D11-4B54-832A-B535C00A9712} = {E1B43AA7-F8D0-4C5A-9CDB-3DEC20C7824B}
+		{1AD08398-1DA5-44B9-99B4-9C7C2D976B59} = {42F7276B-7AFF-4B2C-BD2E-208A399A1E8D}
+		{44CC54DF-9BD1-4E2F-839A-F9993A745C92} = {42F7276B-7AFF-4B2C-BD2E-208A399A1E8D}
+	EndGlobalSection
+EndGlobal
